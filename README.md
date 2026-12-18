@@ -48,20 +48,13 @@ Choose what you feel like eating, shake the illustrated jar (or tap the button),
 - **TheMealDB API** — recipe search, category discovery, and full recipe lookup.
 - **Poppins & Fredoka** — bundled typography.
 
-## 📸 Screenshots
+## 📸 App Showcase
 
-> **Real-device and emulator screenshots will be added here.** The current preview images in the repository are isolated Flutter widget-test previews using sample data; they are not presented as live emulator captures.
+<p align="center">
+  <img src="docs/app-screenshots/YumJar_Showcase.webp" alt="13 actual YumJar screens showing authentication, Smart Jar, discovery, ingredients, instructions, scheduling, weekly planner, cooking mode, favorites, profile and appearance settings" width="100%">
+</p>
 
-When the final captures are ready, place them in `docs/app-screenshots/` and add them here. Suggested screens:
-
-- Splash, Login, and Sign Up
-- Home / Smart Jar
-- Search and Filters
-- Recipe Details
-- Favorites
-- Weekly Meal Planner
-- Cooking Mode
-- Profile and Dark Mode
+*13 real app screenshots, arranged from discovery to cooking and planning. The profile email is hidden for privacy.*
 
 ## 🚀 Getting Started
 
